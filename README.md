@@ -1,5 +1,7 @@
 # Drone Tracker
 
+This is what I worked on the EDTH Hackathon in Munich on 12.02.-15.02.2026. 
+
 Detect objects with a webcam (YOLOv8) and fly a PX4 drone toward them in
 Gazebo simulation. The system is split into two ROS 2 nodes connected by a
 standard topic.
